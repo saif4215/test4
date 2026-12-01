@@ -1,8 +1,8 @@
 # 30-Day Content Pack: Web & App Agency for Local Businesses
 
 ## How to use this
-- Agency name (saifinc) and city (New York) are filled in. Replace anything still in `[SQUARE BRACKETS]` before posting, such as `[NAME]`, `[LINK]`, `[RESULT]`, `[CLIENT]` and `[PRICE RANGE]`.
-- **Never post invented results.** Case study days (15-19) need your real numbers and a client who has agreed. If you have none yet, swap in a "how I'd fix this" teardown with permission.
+- Your name (Saif), agency (saifinc) and city (New York) are filled in. Replace anything still in `[SQUARE BRACKETS]` before posting: `[LINK]` (your booking or audit link), `[PRICE RANGE]`, `[X]` (how many January spots), `[THEIR NAME]` (the person you're messaging) and `[BUSINESS]`.
+- **Never post invented results.** Week 3 is written for an agency with no client results yet: a clearly labelled concept redesign, a free teardown offer and a founding-client offer. After you finish a real project, replace those posts with a real case study and testimonial.
 - Film in batches: one 2-3 hour session covers about 5 Reels. Day numbers are not weekdays, so start on any day.
 - Format key: **Reel** = 20-45 sec vertical video (works for TikTok and Shorts too). **Carousel** = 6-8 slides. **GBP** = Google Business Profile post.
 - Every post ends with ONE call to action. The main one is **"DM me AUDIT"** (free 10-point website audit).
@@ -17,9 +17,9 @@
 **Script:**
 1. (0-3s) Hook, on camera or over footage of a local street.
 2. (3-10s) "Most local food businesses lose customers before they ever walk in, because their website is slow, outdated, or has a PDF menu nobody can read on a phone."
-3. (10-20s) "I'm [NAME] from saifinc. I design websites and apps that get you more orders, bookings and calls."
+3. (10-20s) "I'm Saif from saifinc. I design websites and apps that get you more orders, bookings and calls."
 4. (20-25s) "Over the next month I'll share what actually works. Follow along."
-**Caption:** I'm [NAME], and I help New York cafes, restaurants and local service businesses get more customers online. Every week I'll share what's working (and what's quietly costing you money). Follow along, and if you want a free look at your site, DM me AUDIT.
+**Caption:** I'm Saif, and I help New York cafes, restaurants and local service businesses get more customers online. Every week I'll share what's working (and what's quietly costing you money). Follow along, and if you want a free look at your site, DM me AUDIT.
 
 ### Day 2 - LinkedIn intro + Story poll
 **LinkedIn post:**
@@ -91,8 +91,8 @@ Post a question sticker: "Ask me anything about websites for your business." Rep
 **Facebook:** Share the Day 11 tips as plain text, with no link and no pitch.
 
 ### Day 13 - Reel: current project
-**Hook:** "Building a website for a New York [cafe/restaurant/salon] this week."
-**Script:** Show a quick tour of the in-progress design (blur anything private). Voiceover: "Here's what the owner asked for, here's what I'm doing, and here's the one decision that makes the biggest difference." (e.g. putting the order button above the fold)
+**Hook:** "Behind the scenes: designing a website for a New York cafe."
+**Script:** Show a quick tour of your in-progress design. Use a demo project if you have no live one, and blur anything private. Voiceover: "Here's the problem I'm solving, here's what I'm doing, and here's the one decision that makes the biggest difference." (e.g. putting the order button above the fold)
 **Caption:** One small design choice can move your orders. Here's the one I'm making this week.
 
 ### Day 14 - Story: myth-busting
@@ -100,38 +100,45 @@ Three story slides: "Myth: I don't need a website, I have Instagram." / "Reality
 
 ---
 
-## WEEK 3: Prove it (use REAL results only)
+## WEEK 3: Show your skills (no client results needed)
 
-### Day 15 - Reel: before/after case study
-**Hook:** "Same business. New website. Look at this."
-**Script:** (0-3s) Hook. (3-8s) Show the OLD site (screen recording). (8-14s) Transition. (14-22s) Show the NEW site. (22-30s) "Result: [RESULT, e.g. 'online orders up X% in 60 days']. Want this for your business? DM me AUDIT."
-**Caption:** [CLIENT] came to me with a site that was [problem]. 6 weeks later: [RESULT]. Here's exactly what changed. Want the same? DM "AUDIT".
+### Day 15 - Reel: concept redesign (label it clearly)
+**Hook:** "I redesigned a New York cafe website in 60 seconds. (Concept, not a client.)"
+**Script:**
+1. (0-3s) Hook. Put the word CONCEPT on screen for the whole video.
+2. (3-10s) Show a made-up cafe site with the usual problems: tiny text, PDF menu, no clear button. Use a fictional cafe, never a real business.
+3. (10-18s) Time-lapse of you redesigning it.
+4. (18-26s) Show the result: big photo, one-tap order button, readable menu, opening hours at the top.
+5. (26-30s) "Want this for your cafe? DM me AUDIT."
+**Caption:** A concept redesign for a made-up cafe, to show how I think about layout. Not a real client and not a real result. Want me to look at your real site? DM AUDIT.
 
-### Day 16 - LinkedIn case study
-> [CLIENT], a [type] in New York, had a website that loaded in 9 seconds and a PDF menu.
-> What we changed: 1) [change] 2) [change] 3) [change]
-> What happened: [RESULT]
-> The lesson: it usually isn't about a fancier website. It's about making the next step obvious.
-> If you run a local business and want a similar review, message me.
+### Day 16 - LinkedIn: how I work
+> 5 questions I ask before designing a website for a local business:
+> 1. What's the ONE thing a visitor should do? (order, book, call)
+> 2. Where do most of your customers come from today?
+> 3. What do people ask you most often?
+> 4. What do your best competitors do well?
+> 5. What does your place feel like in person?
+> A website that answers these beats a prettier one that doesn't. If you run a local business in New York and want me to look at yours, message me.
 
-### Day 17 - Teardown video (get permission first)
-**Hook:** "I reviewed a local cafe's website. Here's what I'd fix."
-**Script:** Screen-record yourself reviewing a site (with the owner's permission). Give 3 specific fixes. End: "If you'd like this for your site, DM me TEARDOWN."
-**Caption:** Thanks to [BUSINESS] for letting me do this publicly. Three fixes any cafe can steal.
+### Day 17 - Reel: free teardown offer
+**Hook:** "I'll review 3 New York cafe and restaurant websites on video. Free."
+**Script:** "I'm reviewing three local business websites on video, with three specific fixes for each. Comment TEARDOWN or DM me your website link and I'll pick three." Show your screen with a quick example on a demo site.
+**Caption:** Free video review of your website, with 3 specific fixes. Comment "TEARDOWN" or DM me your link. I'll send you the video privately first. I only post one if the owner says yes.
+(This also builds your first proof. When an owner agrees, post it with `[BUSINESS]` credited.)
 
-### Day 18 - Reel: client testimonial
-**Hook:** "Here's what [NAME] says about working with us."
-**Script:** 20-sec clip of the client answering: "What was the problem before? What changed? Would you recommend it?" Add captions. (Ask for permission to post.)
-**Caption:** Words from the person who actually uses the website every day.
+### Day 18 - Post: founding client offer
+**Caption:** I'm taking on 2 New York cafes or restaurants as founding clients. You get a new website at a reduced price. In return I ask for honest feedback and permission to show the finished site. Interested? DM me FOUNDING.
+(Create a simple graphic: "2 founding client spots, New York cafes and restaurants.")
 
-### Day 19 - Carousel: case study numbers
-**Slides:** 1) [CLIENT]: from [problem] to [RESULT] 2) Before screenshot 3) After screenshot 4) What we changed (3 bullets) 5) Result with real numbers 6) "Want this for your business? DM me AUDIT."
+### Day 19 - Carousel: what working with saifinc looks like
+**Slides:** 1) How we build your website 2) Step 1: a 15-minute call about your customers 3) Step 2: a simple plan and page layout 4) Step 3: a design preview you approve 5) Step 4: built and tested on phones 6) Step 5: launch and handover 7) "Want to start? DM me AUDIT."
 
 ### Day 20 - LinkedIn blog share
 Publish your first blog post (e.g. "Website design for restaurants in New York: what it costs and what to include"). Post: "I wrote down everything local owners ask me about website design. Link in comments."
 
 ### Day 21 - Story Q&A + engagement day
-Share a result screenshot (real) and a question sticker: "What would you want from a new website?"
+Share a sneak peek of your concept redesign and add a question sticker: "What would you want from a new website?"
 
 ---
 
@@ -166,7 +173,7 @@ Share a result screenshot (real) and a question sticker: "What would you want fr
 **Script:** Screen-record your 10-point checklist in action on a demo site. "This takes me 10 minutes and could save you hundreds of lost orders. DM me AUDIT."
 
 ### Day 29 - Story countdown + DM follow-up
-Post a countdown sticker for the January spots. Message everyone who replied, voted or messaged during the month: "Hi [NAME], I'm booking my January slots. Still interested in the free audit?"
+Post a countdown sticker for the January spots. Message everyone who replied, voted or messaged during the month: "Hi [THEIR NAME], I'm booking my January slots. Still interested in the free audit?"
 
 ### Day 30 - Month recap (Carousel or Reel)
 **Slides/script:** "30 days of posting. What I learned: 1) [real lesson] 2) [real lesson] 3) [real lesson]. What worked: [real stat]. What's next: more [topic]. Thanks to everyone who followed along."
@@ -175,9 +182,9 @@ Post a countdown sticker for the January spots. Message everyone who replied, vo
 ---
 
 ## Reply templates (save these)
-- **Someone comments AUDIT/MENU/PRICE:** "Great, sending you a DM now! 🙌" then DM: "Hi [NAME], thanks for asking! What's your business and website link? I'll send back 3 quick fixes within 24 hours."
+- **Someone comments AUDIT/MENU/PRICE:** "Great, sending you a DM now! 🙌" then DM: "Hi [THEIR NAME], thanks for asking! What's your business and website link? I'll send back 3 quick fixes within 24 hours."
 - **After the audit:** "Here are 3 things I'd change. Happy to walk you through them in a 15-minute call. Does [day/time] work?"
-- **Cold outreach:** "Hi [NAME], I looked at [BUSINESS]'s website on mobile and spotted 3 quick fixes that could get you more [orders/bookings]. Want me to send a 2-minute video?"
+- **Cold outreach:** "Hi [THEIR NAME], I looked at [BUSINESS]'s website on mobile and spotted 3 quick fixes that could get you more [orders/bookings]. Want me to send a 2-minute video?"
 
 ## Weekly checklist
 - [ ] Batch-film 4-5 clips on one day
