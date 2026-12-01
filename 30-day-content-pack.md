@@ -1,29 +1,29 @@
 # 30-Day Content Pack: Web & App Agency for Local Businesses
 
 ## How to use this
-- Replace every `[PLACEHOLDER]` before posting: `[AGENCY]`, `[CITY]`, `[NAME]`, `[LINK]`, `[RESULT]`.
+- Agency name (saifinc) and city (New York) are filled in. Replace anything still in `[SQUARE BRACKETS]` before posting, such as `[NAME]`, `[LINK]`, `[RESULT]`, `[CLIENT]` and `[PRICE RANGE]`.
 - **Never post invented results.** Case study days (15-19) need your real numbers and a client who has agreed. If you have none yet, swap in a "how I'd fix this" teardown with permission.
 - Film in batches: one 2-3 hour session covers about 5 Reels. Day numbers are not weekdays, so start on any day.
 - Format key: **Reel** = 20-45 sec vertical video (works for TikTok and Shorts too). **Carousel** = 6-8 slides. **GBP** = Google Business Profile post.
 - Every post ends with ONE call to action. The main one is **"DM me AUDIT"** (free 10-point website audit).
-- Hashtags (Instagram, 5 max): `#[city]food #[city]business #smallbusinesswebsite #restaurantmarketing #cafelife`
+- Hashtags (Instagram, 5 max): `#newyorkfood #newyorkbusiness #smallbusinesswebsite #restaurantmarketing #cafelife`
 
 ---
 
 ## WEEK 1: Establish who you help
 
 ### Day 1 - Intro Reel
-**Hook (on screen, 0-3s):** "I build websites for [CITY] cafes and restaurants."
+**Hook (on screen, 0-3s):** "I build websites for New York cafes and restaurants."
 **Script:**
 1. (0-3s) Hook, on camera or over footage of a local street.
 2. (3-10s) "Most local food businesses lose customers before they ever walk in, because their website is slow, outdated, or has a PDF menu nobody can read on a phone."
-3. (10-20s) "I'm [NAME] from [AGENCY]. I design websites and apps that get you more orders, bookings and calls."
+3. (10-20s) "I'm [NAME] from saifinc. I design websites and apps that get you more orders, bookings and calls."
 4. (20-25s) "Over the next month I'll share what actually works. Follow along."
-**Caption:** I'm [NAME], and I help [CITY] cafes, restaurants and local service businesses get more customers online. Every week I'll share what's working (and what's quietly costing you money). Follow along, and if you want a free look at your site, DM me AUDIT.
+**Caption:** I'm [NAME], and I help New York cafes, restaurants and local service businesses get more customers online. Every week I'll share what's working (and what's quietly costing you money). Follow along, and if you want a free look at your site, DM me AUDIT.
 
 ### Day 2 - LinkedIn intro + Story poll
 **LinkedIn post:**
-> I help local businesses in [CITY] turn their website into their best employee.
+> I help local businesses in New York turn their website into their best employee.
 > Here's what I've noticed building sites for cafes and restaurants: the owners are brilliant at food and service. The website is the one thing nobody had time for.
 > That's the gap I fill. Websites and apps built around what a local business actually needs: orders, bookings, calls.
 > If you know a cafe, restaurant or small service business with an outdated site, I'd love an introduction.
@@ -40,8 +40,8 @@
 **Caption:** Three quick checks you can do in 2 minutes. If your site fails even one, it's costing you customers. Want me to check yours for free? DM "AUDIT".
 
 ### Day 4 - GBP post + Facebook local group
-**GBP post:** "Does your business website work on a phone? We build fast, mobile-friendly websites for [CITY] cafes, restaurants and local services. Free 10-point website review: [LINK]"
-**Facebook group (value, not pitch):** "Quick tip for any [CITY] business owners: open your website on your phone right now and try to find your opening hours and your menu or prices. If it takes more than 10 seconds, customers are giving up. Happy to answer questions about fixing it."
+**GBP post:** "Does your business website work on a phone? We build fast, mobile-friendly websites for New York cafes, restaurants and local services. Free 10-point website review: [LINK]"
+**Facebook group (value, not pitch):** "Quick tip for any New York business owners: open your website on your phone right now and try to find your opening hours and your menu or prices. If it takes more than 10 seconds, customers are giving up. Happy to answer questions about fixing it."
 
 ### Day 5 - Carousel: "Is your website losing you customers?" (lead magnet)
 **Slide 1:** Is your website losing you customers? (10-point check)
@@ -91,7 +91,7 @@ Post a question sticker: "Ask me anything about websites for your business." Rep
 **Facebook:** Share the Day 11 tips as plain text, with no link and no pitch.
 
 ### Day 13 - Reel: current project
-**Hook:** "Building a website for a [CITY] [cafe/restaurant/salon] this week."
+**Hook:** "Building a website for a New York [cafe/restaurant/salon] this week."
 **Script:** Show a quick tour of the in-progress design (blur anything private). Voiceover: "Here's what the owner asked for, here's what I'm doing, and here's the one decision that makes the biggest difference." (e.g. putting the order button above the fold)
 **Caption:** One small design choice can move your orders. Here's the one I'm making this week.
 
@@ -108,7 +108,7 @@ Three story slides: "Myth: I don't need a website, I have Instagram." / "Reality
 **Caption:** [CLIENT] came to me with a site that was [problem]. 6 weeks later: [RESULT]. Here's exactly what changed. Want the same? DM "AUDIT".
 
 ### Day 16 - LinkedIn case study
-> [CLIENT], a [type] in [CITY], had a website that loaded in 9 seconds and a PDF menu.
+> [CLIENT], a [type] in New York, had a website that loaded in 9 seconds and a PDF menu.
 > What we changed: 1) [change] 2) [change] 3) [change]
 > What happened: [RESULT]
 > The lesson: it usually isn't about a fancier website. It's about making the next step obvious.
@@ -128,7 +128,7 @@ Three story slides: "Myth: I don't need a website, I have Instagram." / "Reality
 **Slides:** 1) [CLIENT]: from [problem] to [RESULT] 2) Before screenshot 3) After screenshot 4) What we changed (3 bullets) 5) Result with real numbers 6) "Want this for your business? DM me AUDIT."
 
 ### Day 20 - LinkedIn blog share
-Publish your first blog post (e.g. "Website design for restaurants in [CITY]: what it costs and what to include"). Post: "I wrote down everything local owners ask me about website design. Link in comments."
+Publish your first blog post (e.g. "Website design for restaurants in New York: what it costs and what to include"). Post: "I wrote down everything local owners ask me about website design. Link in comments."
 
 ### Day 21 - Story Q&A + engagement day
 Share a result screenshot (real) and a question sticker: "What would you want from a new website?"
@@ -158,7 +158,7 @@ Share a result screenshot (real) and a question sticker: "What would you want fr
 **Script:** "Here's what 'later' costs. Every day, someone searches 'cafe near me', finds your competitor's site, and orders from them. A simple site pays for itself fast. Want to see what that looks like for your place? DM me AUDIT."
 
 ### Day 27 - GBP offer + Facebook group
-**GBP:** "Now booking January website projects for [CITY] businesses. Free audit: [LINK]"
+**GBP:** "Now booking January website projects for New York businesses. Free audit: [LINK]"
 **Facebook:** Answer any questions from the month in one helpful post and mention you have a few January slots.
 
 ### Day 28 - Reel: behind the scenes of an audit
